@@ -1,0 +1,1 @@
+- Crochet Encyclopedia: https://www.softouch.on.ca/kb/data/Stitch%20Encyclopedia%20-%20Crochet.pdf
